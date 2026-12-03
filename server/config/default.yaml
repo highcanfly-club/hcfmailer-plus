@@ -276,6 +276,14 @@ builtinZoneMTA:
   processes: 2
   connections: 5
   # poolName: 'mail.example.com' # defaults to os.hostname()
+  # Optional smart host: when set, all mail is relayed through it instead of being delivered directly to the MX.
+  # relayHost: smtp.example.com
+  # relayHostPort: 587
+  # relayHostUser: user
+  # relayHostPassword: password
+  # MTA-STS check of recipient domains. Defaults to false when relayHost is set (the check cannot succeed against
+  # a relay), true otherwise. Set explicitly to override.
+  # mtaSts: true
 
 seleniumWebDriver:
   browser: phantomjs

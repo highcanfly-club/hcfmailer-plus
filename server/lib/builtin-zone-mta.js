@@ -141,8 +141,16 @@ async function createConfig() {
             }
         },
 
+        // MTA-STS (RFC 8461) validates the *recipient domain's MX hosts* against the policy published by that domain.
+        // When all mail goes through a relay host (smart host such as smtp.gmail.com), ZoneMTA connects to the relay and
+        // not to the MX, so the check always fails ("MTA-STS policy check failed for smtp.gmail.com") for recipients
+        // whose domain publishes a policy (e.g. gmail.com). The relay is responsible for the recipient-side policy,
+        // therefore the check is disabled by default when a relay host is configured.
+        // It can be forced either way with builtinZoneMTA.mtaSts (true/false) in the configuration.
         mtaSts: {
-            enabled: true
+            enabled: typeof config.builtinZoneMTA.mtaSts === 'boolean'
+                ? config.builtinZoneMTA.mtaSts
+                : !(typeof config.builtinZoneMTA.relayHost === 'string' && config.builtinZoneMTA.relayHost.length > 0)
         },
     };
 

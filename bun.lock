@@ -205,7 +205,7 @@
       "name": "mailtrain-zone-mta",
       "version": "1.0.0",
       "dependencies": {
-        "@zone-eu/zone-mta": "^3.11.4",
+        "@zone-eu/zone-mta": "^3.11.6",
         "libmime": "^5.4.8",
         "zonemta-delivery-counters": "^1.0.1",
         "zonemta-limiter": "^1.0.0",
@@ -1204,11 +1204,11 @@
 
     "@zone-eu/types": ["@zone-eu/types@0.1.7", "", { "dependencies": { "@zone-eu/mailsplit": "5.4.11" }, "peerDependencies": { "ioredis": "^5.0.0", "mongodb": "^7.7.0" } }, "sha512-nZLTsXvrb71/qpIfveLi2ioZfJhbtiAZV9FMWqnEtsTweu74ZSY67g5kZO+8FeXMxl4Rxmj8BaqllgYDjqO75w=="],
 
-    "@zone-eu/wild-config": ["@zone-eu/wild-config@1.7.7", "", { "dependencies": { "deep-extend": "0.6.0", "minimist": "1.2.8", "toml": "5.0.0" } }, "sha512-6oHDEp+0pfg/AyA6D8YNkbuQj+1Pk76dgczoMUjH3HlFMyVWHNXWhsTbmpuGo/1YXy5hmCY1Or4CwpEKLDTe+A=="],
+    "@zone-eu/wild-config": ["@zone-eu/wild-config@1.7.10", "", { "dependencies": { "deep-extend": "0.6.0", "minimist": "1.2.8", "toml": "5.0.1" } }, "sha512-+vHvva8nAn64b13tdSuT440aIMlCn3FhzO0O2KuoNyyRp00L97FCuzBr8p2GsMWVN3/cNQwF49U8aqr+B+Yalg=="],
 
-    "@zone-eu/wild-plugins": ["@zone-eu/wild-plugins@1.0.10", "", { "dependencies": { "@zone-eu/mailsplit": "5.4.16", "dgram": "1.0.1", "gelf": "2.0.1", "libmime": "5.4.3", "msgpack-js": "0.3.0", "nodemailer": "10.0.9", "npmlog": "7.0.1", "punycode.js": "2.3.1" }, "peerDependencies": { "@zone-eu/types": "^0.1.4" } }, "sha512-jtyMSz/WpL38JcoqRaaPLYv+J6VRnSl/Ny0N/PXg4ftXB8O1WnKoEI7e/zZPNwQAkOSQwtt3+45hz1c0pJyDyw=="],
+    "@zone-eu/wild-plugins": ["@zone-eu/wild-plugins@1.0.12", "", { "dependencies": { "@zone-eu/mailsplit": "5.4.29", "dgram": "1.0.1", "gelf": "2.0.1", "libmime": "5.6.3", "msgpack-js": "0.3.0", "nodemailer": "10.2.1", "npmlog": "7.0.1", "punycode.js": "2.3.1" }, "peerDependencies": { "@zone-eu/types": "^0.1.7" } }, "sha512-blgoyobiKhEz0TFfm6O1MSegsynZDji8NLVUk0tvlxk/TXj1NsaDMbxadJSV0iTlbFSp/Ql0o+nYLPBHdgheGA=="],
 
-    "@zone-eu/zone-mta": ["@zone-eu/zone-mta@3.11.4", "", { "dependencies": { "@zone-eu/mailsplit": "5.4.20", "@zone-eu/seq-index": "1.1.5", "@zone-eu/wild-config": "1.7.7", "@zone-eu/wild-plugins": "1.0.10", "base32.js": "0.1.0", "crc-32": "1.2.2", "dnscache": "1.0.2", "form-data": "4.0.6", "gelf": "2.0.1", "http-parser-js": "0.5.10", "ioredis": "5.11.1", "isemail": "3.2.0", "js-yaml": "5.4.2", "libmime": "5.4.7", "mailauth": "7.1.1", "minimist": "1.2.8", "mongodb": "4.17.2", "msgpack-js": "0.3.0", "mx-connect": "2.0.2", "nodemailer": "10.0.14", "npmlog": "7.0.1", "prom-client": "15.1.3", "punycode": "2.3.1", "restify": "12.0.0", "smtp-server": "3.19.17", "srs.js": "0.1.0", "undici": "8.11.2" }, "bin": { "check-bounce": "bin/check-bounce.js" } }, "sha512-zqavIMjwVpo+LCmmbX45OnyNZ+XstBghnlzw8JZx6jB7gK9QJQa+0lYtS9c8kfnvKGnc58xArJ7ic/cu56hDug=="],
+    "@zone-eu/zone-mta": ["@zone-eu/zone-mta@3.11.6", "", { "dependencies": { "@zone-eu/mailsplit": "5.4.29", "@zone-eu/seq-index": "1.1.5", "@zone-eu/wild-config": "1.7.10", "@zone-eu/wild-plugins": "1.0.12", "base32.js": "0.1.0", "crc-32": "1.2.2", "dnscache": "1.0.2", "form-data": "4.0.6", "gelf": "2.0.1", "http-parser-js": "0.5.10", "ioredis": "5.11.1", "isemail": "3.2.0", "js-yaml": "5.5.0", "libmime": "5.6.3", "mailauth": "8.0.4", "minimist": "1.2.8", "mongodb": "4.17.2", "msgpack-js": "0.3.0", "mx-connect": "2.0.3", "nodemailer": "10.2.1", "npmlog": "7.0.1", "prom-client": "15.1.3", "punycode": "2.3.1", "restify": "12.1.0", "smtp-server": "3.21.1", "srs.js": "0.1.0", "undici": "8.12.3" }, "bin": { "check-bounce": "bin/check-bounce.js" } }, "sha512-XUalxiHSXw6KqlzF+4KiLmvioCVXICgc+K7NUviXP0MlVZtD+nm9NjOGNa8MlaEyFHWAfpKXaGsxH+d+Yn7rqQ=="],
 
     "abbrev": ["abbrev@2.0.0", "", {}, "sha512-6/mh1E2u2YgEsCHdY0Yx5oW+61gZU+1vXaoiHHrpKeuRNNgFvS+/jrwHiQhB5apAf5oB7UB7E19ol2R2LKH8hQ=="],
 
@@ -2162,7 +2162,7 @@
 
     "jest-worker": ["jest-worker@27.5.1", "", { "dependencies": { "@types/node": "*", "merge-stream": "^2.0.0", "supports-color": "^8.0.0" } }, ""],
 
-    "joi": ["joi@18.2.9", "", { "dependencies": { "@hapi/address": "^5.1.1", "@hapi/formula": "^3.0.2", "@hapi/hoek": "^11.0.7", "@hapi/pinpoint": "^2.0.1", "@hapi/tlds": "^1.1.1", "@hapi/topo": "^6.0.2", "@standard-schema/spec": "^1.1.0" } }, "sha512-2mD929bUVKUhOLQQEVhlf6EZ0Mlo0DeRb5MO7cViR9AXLtBauuccEtB1py9Ocxpo/P7ucnh442iY/iOwrh3IQw=="],
+    "joi": ["joi@18.3.0", "", { "dependencies": { "@hapi/address": "^5.1.1", "@hapi/formula": "^3.0.2", "@hapi/hoek": "^11.0.7", "@hapi/pinpoint": "^2.0.1", "@hapi/tlds": "^1.1.1", "@hapi/topo": "^6.0.2", "@standard-schema/spec": "^1.1.0" } }, "sha512-/RwAK4BAfzcdbdFg073tzq4/xhY6Q7lMd5AmjqTL6pu0QFJdEmtswgm8BvgwXvOKuPNYQ8XrdQrrW/gF65LiNw=="],
 
     "jquery": ["jquery@3.7.1", "", {}, "sha512-m4avr8yL8kmFN8psrbFFFmB/If14iN5o9nw/NgnnM+kybDJpRsAynV2BsfpTYrTRysYUdADVD7CkUUizgkpLfg=="],
 
@@ -2316,7 +2316,7 @@
 
     "lru.min": ["lru.min@1.1.5", "", {}, "sha512-5J9ysMYUpYIg9RF2vJpy9SinEmSviFSe0GyPpCQ4L5QSkLAgeLXlTAOu2ZwWUU5m+0SBl6gUU1R1ZQB3aKypfA=="],
 
-    "mailauth": ["mailauth@7.1.1", "", { "dependencies": { "@postalsys/vmc": "1.1.5", "commander": "15.0.0", "fast-xml-parser": "5.11.2", "ipaddr.js": "2.5.0", "joi": "18.2.9", "libmime": "5.4.7", "nodemailer": "10.0.14", "punycode.js": "2.3.1", "tldts": "7.4.16", "undici": "8.11.2" }, "bin": "bin/mailauth.js" }, "sha512-IJKBJgdxVT5pgahdVSWxum3yLlI25SSlIbEXiJAVYICc7rNuTQ9ZklZkArNvx/8bcc5N3cKcQz+AAKrcRNj7kw=="],
+    "mailauth": ["mailauth@8.0.4", "", { "dependencies": { "@postalsys/vmc": "1.1.5", "commander": "14.0.3", "fast-xml-parser": "5.11.2", "ipaddr.js": "2.5.0", "joi": "18.3.0", "libmime": "5.6.2", "nodemailer": "10.2.0", "punycode.js": "2.3.1", "tldts": "7.4.19", "undici": "7.30.1" }, "bin": { "mailauth": "bin/mailauth.cjs" } }, "sha512-cANHnIBiutXGQ3AxCCc0KVDOgJNxz99a+2E8qpjZw9/lMXUDS885T+//IamaLtbtj5fh1wOdSjT8yD8CA9EPEg=="],
 
     "mailparser": ["mailparser@3.12.4", "", { "dependencies": { "@zone-eu/mailsplit": "5.4.29", "he": "1.2.0", "html-to-text": "10.0.1", "libmime": "5.6.3", "linkify-it": "5.0.2", "nodemailer": "10.2.1", "punycode.js": "2.3.1", "tlds": "1.261.0" } }, "sha512-FdoMF+S89/AQaJHY7StwTfABPHZ8Vey+CDyUno5j+TO0jF0UxM+la4Pe9MeqKqBO4Y9ZMB2eomdyg5i+jzpfZw=="],
 
@@ -2550,7 +2550,7 @@
 
     "multer": ["multer@2.5.0", "", { "dependencies": { "append-field": "^1.0.0", "busboy": "^1.6.0", "type-is": "^1.6.18" } }, "sha512-BsqOzYGVq49JcW2IzoSAxeKYRevb+dGGPPWleOR8Lrlk4igwxu1/9pwSXlByhCb7MVZDrNJFC0IBP5/O5nLYRw=="],
 
-    "mx-connect": ["mx-connect@2.0.2", "", { "dependencies": { "ipaddr.js": "2.5.0", "mailauth": "7.1.1", "punycode": "2.3.1" } }, "sha512-bvGxeB5SdHX0eY9CthmjThTGl5/a0u5KfIUsu3m8SUTQCizCRXOsATPIguke1+6NWuF6IIQ09edJOiDGh3cjgA=="],
+    "mx-connect": ["mx-connect@2.0.3", "", { "dependencies": { "ipaddr.js": "2.5.0", "mailauth": "8.0.4", "punycode": "2.3.1" } }, "sha512-L6ZO007PAx6DKGblf9wcsrXLsfrNfIe+Xu0uvQTSs+L1hONXXuD6Yt4XtWWwjUv+P8hA1gQDvGrooLT1YYWT6g=="],
 
     "mysql2": ["mysql2@3.24.6", "", { "dependencies": { "aws-ssl-profiles": "^1.1.2", "generate-function": "^2.3.1", "iconv-lite": "^0.7.3", "long": "^5.3.2", "lru.min": "^1.1.4", "named-placeholders": "^1.1.6", "sql-escaper": "^1.5.1" }, "peerDependencies": { "@types/node": ">= 8" } }, "sha512-enu73KhbAua2L3dIxjc6qg6ZJ7H3pt1BImZASWNWY5xSsmJ1ZuUPULTDGXgmJbI61vb+nJAG19IZclIq19UidQ=="],
 
@@ -2974,7 +2974,7 @@
 
     "resolve-url": ["resolve-url@0.2.1", "", {}, ""],
 
-    "restify": ["restify@12.0.0", "", { "dependencies": { "assert-plus": "^1.0.0", "csv": "^6.2.2", "escape-regexp-component": "^1.0.2", "ewma": "^2.0.1", "find-my-way": "^9.6.0", "formidable": "^1.2.1", "http-signature": "^1.3.6", "lodash": "^4.17.11", "lru-cache": "^7.14.1", "mime": "^3.0.0", "negotiator": "^0.6.2", "once": "^1.4.0", "pidusage": "^3.0.2", "pino": "^8.7.0", "qs": "^6.15.2", "restify-errors": "^8.0.2", "semver": "^7.3.8", "send": "^1.2.1", "vasync": "^2.2.0" }, "optionalDependencies": { "dtrace-provider": "~0.8" }, "bin": { "report-latency": "bin/report-latency" } }, "sha512-phWRX0ca9sSulM6SJ2SxnPze7gmkm2ePLNd6cuo9loM1UfARu+ZhcNNCKldEal/R3virVcl6Anp1XyPNVVCptQ=="],
+    "restify": ["restify@12.1.0", "", { "dependencies": { "assert-plus": "^1.0.0", "csv": "^6.2.2", "escape-regexp-component": "^1.0.2", "ewma": "^2.0.1", "find-my-way": "^9.6.0", "formidable": "^1.2.1", "http-signature": "^1.3.6", "lodash": "^4.17.11", "lru-cache": "^7.14.1", "mime": "^3.0.0", "negotiator": "^0.6.2", "once": "^1.4.0", "pidusage": "^3.0.2", "pino": "^8.7.0", "qs": "^6.15.2", "restify-errors": "^8.0.2", "semver": "^7.3.8", "send": "^1.2.1", "vasync": "^2.2.0" }, "optionalDependencies": { "dtrace-provider": "~0.8" }, "bin": { "report-latency": "bin/report-latency" } }, "sha512-iuSkAwXtPa+HTxhQ8T1oTRMQVMvknbGtGXcP3i5aco11vGidWwLfQfLZQPehWfJojzEoTssdahcyEAcH1S4pgA=="],
 
     "restify-errors": ["restify-errors@8.1.0", "", { "dependencies": { "@netflix/nerror": "^1.1.3", "assert-plus": "^1.0.0", "lodash": "^4.17.21" }, "optionalDependencies": { "safe-json-stringify": "^1.2.0" } }, "sha512-9ZYZTL9qli2hYykL3newPLf8RLgpSz+4RpZ7KKVSAj4CgCA8PwlfATI4onV13IZ3ldzV3M/2bJom6GQEAwS9aQ=="],
 
@@ -3522,25 +3522,9 @@
 
     "@zone-eu/wild-config/deep-extend": ["deep-extend@0.6.0", "", {}, "sha512-LOHxIOaPYdHlJRtCQfDIVZtfw/ufM8+rVj649RIHzcm/vGwQRXFt6OPqIFWsm2XEMrNIEtWR64sY1LEKD2vAOA=="],
 
-    "@zone-eu/wild-config/toml": ["toml@5.0.0", "", {}, "sha512-bsqEd+g7fzlrw7LEynQ6W6aOK/lTOlepz5x1sJyIV9fTZVJS2Q76nuju6FK+gZhW5bUpvB7mCEqdR0u4WziMFw=="],
+    "@zone-eu/wild-config/toml": ["toml@5.0.1", "", {}, "sha512-EqYNA/YvUNndrA2B3O2ojzLQoTQrBxeZ9UIjQwk8t10oe6n7dwclBwd9IdZQTOKwe6vWX+AXtl6IntXRbepdxQ=="],
 
-    "@zone-eu/wild-plugins/@zone-eu/mailsplit": ["@zone-eu/mailsplit@5.4.16", "", { "dependencies": { "libbase64": "1.3.0", "libmime": "5.4.3", "libqp": "2.1.1" } }, "sha512-zQ9iXvlT3Wi/hazeC1MdI4rQc1UJwJ6IQ6QzSZ5KDxLZZWQSazWLOzImLFluXadKShJ9WJvI1xH+AyVS8b9azg=="],
-
-    "@zone-eu/wild-plugins/libmime": ["libmime@5.4.3", "", { "dependencies": { "encoding-japanese": "2.3.0", "iconv-lite": "0.7.3", "libbase64": "1.3.0", "libqp": "2.1.1" } }, "sha512-di9BoDabBUMqjeD/wGj+hHpSgdqAph5ui7w6OdY6NpzU6O6VFLQsMOg9tqCjm/zf9OHzAM9EZxSOF7uIb8O8Hw=="],
-
-    "@zone-eu/wild-plugins/nodemailer": ["nodemailer@10.0.9", "", {}, "sha512-BF0qcyplCwp+jMk6HCjFykBz/YhhZSsxrARhOldLwFWH+8kGjQsd2WIMIZhqEuyXRoGFi0ONbDeWDMDoL8MhLw=="],
-
-    "@zone-eu/zone-mta/@zone-eu/mailsplit": ["@zone-eu/mailsplit@5.4.20", "", { "dependencies": { "libbase64": "1.3.2", "libmime": "5.4.7", "libqp": "2.1.2" } }, "sha512-6B2w0zRBWOwbO5h7SL5N/2z1AuNchTP3OT33MObUr4/cz9bWPrZ6KadLKxnSrOZG0AGu7Q03p4X7eQhZHc1u/A=="],
-
-    "@zone-eu/zone-mta/js-yaml": ["js-yaml@5.4.2", "", { "dependencies": { "argparse": "^2.0.1" }, "bin": "bin/js-yaml.mjs" }, "sha512-m+aqu+LwO1O6sIopafj8HUVl5aawITwZQe/yHpMCKjaWBaA/d07B/QdMb3529REftiU+RMMHL3Vlsw3hON7vWg=="],
-
-    "@zone-eu/zone-mta/libmime": ["libmime@5.4.7", "", { "dependencies": { "encoding-japanese": "2.4.0", "iconv-lite": "0.7.3", "libbase64": "1.3.2", "libqp": "2.1.2" } }, "sha512-r1ENu4wMVSB52AAORwaW4L/MeQJr9rryzHLRpcjud3zcUPWXh1Xkgn+tAqL8oTnRO/LW7y5xxPBE20ta5amtMA=="],
-
-    "@zone-eu/zone-mta/nodemailer": ["nodemailer@10.0.14", "", {}, "sha512-eJoLFKg55fesSlzUekmfOv/SBXh4KUYT8oiQc2RLP0tfG0rbNMJBK7wgHJwXTJwqyKlSJMz9UzDZ4v+aHEvo8g=="],
-
-    "@zone-eu/zone-mta/smtp-server": ["smtp-server@3.19.17", "", { "dependencies": { "ipv6-normalize": "1.0.1", "nodemailer": "10.0.14", "punycode.js": "2.3.1" } }, "sha512-/9RwyNTcR8osMQWOvC8NV8l57ddPyYXvuG+wa1Ua4cD/I41z7zCMsGtXLa9vxlrggjRrfejr50X0WS/9NuVWqQ=="],
-
-    "@zone-eu/zone-mta/undici": ["undici@8.11.2", "", {}, "sha512-u4UB2/IrKdU6lFxumHmmo1a3fCQO5tzQllRorfoRS63txhrB7xTpSn1PftwC4qEHkOaqP95fCWW4lJzwErwzhQ=="],
+    "@zone-eu/zone-mta/js-yaml": ["js-yaml@5.5.0", "", { "dependencies": { "argparse": "^3.0.3" }, "bin": { "js-yaml": "bin/js-yaml.mjs" } }, "sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg=="],
 
     "accepts/negotiator": ["negotiator@1.1.0", "", { "dependencies": { "content-type": "^2.1.0" } }, "sha512-NMPBRMJgiQHjbd8phG3Vebdx4kZ1H121rbl5IkMqeOsahptB9BKo/d7oJ3zTXqTgagn2bWlNSXkh0QUGM31RYg=="],
 
@@ -3700,17 +3684,13 @@
 
     "loader-utils/json5": ["json5@1.0.2", "", { "dependencies": { "minimist": "^1.2.0" }, "bin": { "json5": "lib/cli.js" } }, "sha512-g1MWMLBiz8FKi1e4w0UyVL3w+iJceWAFBAaBnnGKOpNa5f8TLktkbre1+s6oICydWAm+HRUGTmI+//xv2hvXYA=="],
 
-    "mailauth/commander": ["commander@15.0.0", "", {}, "sha512-z67u4ZhzCL/Tydu1lJARtEZYWbWaN7oYLHbsuzocr6y4N6WZAagG3RQ4FW61V1/0+jImpj293XfrcYnd1qxtPg=="],
-
     "mailauth/ipaddr.js": ["ipaddr.js@2.5.0", "", {}, "sha512-aq+t5NAc+cS6rZQQVWC2x98CPqGtKKTMDd4Gaodv0wShnItdKg/51djkGJ1hqH+Oy0ivDftCbSLCQob8zso01w=="],
 
-    "mailauth/libmime": ["libmime@5.4.7", "", { "dependencies": { "encoding-japanese": "2.4.0", "iconv-lite": "0.7.3", "libbase64": "1.3.2", "libqp": "2.1.2" } }, "sha512-r1ENu4wMVSB52AAORwaW4L/MeQJr9rryzHLRpcjud3zcUPWXh1Xkgn+tAqL8oTnRO/LW7y5xxPBE20ta5amtMA=="],
+    "mailauth/libmime": ["libmime@5.6.2", "", { "dependencies": { "encoding-japanese": "2.4.0", "iconv-lite": "0.7.3", "libbase64": "1.4.1", "libqp": "3.0.1" } }, "sha512-qkEnA6lNRmGyYnKuv6cy9Z6MU2fTEXLWUm8RvzvVPgYcyawzAP4kcvn9vtikBLSgkLlAbRznkIeT2dglni4siw=="],
 
-    "mailauth/nodemailer": ["nodemailer@10.0.14", "", {}, "sha512-eJoLFKg55fesSlzUekmfOv/SBXh4KUYT8oiQc2RLP0tfG0rbNMJBK7wgHJwXTJwqyKlSJMz9UzDZ4v+aHEvo8g=="],
+    "mailauth/nodemailer": ["nodemailer@10.2.0", "", {}, "sha512-/XyGw6kX2stMdKGUJdAQmYAeY1FscWfdRydfd2NtK3A3KDfUUXCqZzExSNAt2xhh90X2qLCR+o2Gd48YPJcJwA=="],
 
-    "mailauth/tldts": ["tldts@7.4.16", "", { "dependencies": { "tldts-core": "^7.4.16" }, "bin": "bin/cli.js" }, "sha512-QwBER5KMR86IIjpIiO7H/Z3IMJPsZ1A6RKPAqzTTgOyUQUSt9FdnKcqhTaJmkY6HVrgouZHZR0ncK5QxvmnQeg=="],
-
-    "mailauth/undici": ["undici@8.11.2", "", {}, "sha512-u4UB2/IrKdU6lFxumHmmo1a3fCQO5tzQllRorfoRS63txhrB7xTpSn1PftwC4qEHkOaqP95fCWW4lJzwErwzhQ=="],
+    "mailauth/undici": ["undici@7.30.1", "", {}, "sha512-03KrMbjIFDWQR5RNPrSw3bd1r12JpyFQl9/yxjUbJtqkjmllqC5lFjZh6ujeuJCKr8EOQvRW872Oy/az+nLYxg=="],
 
     "mailparser/he": ["he@1.2.0", "", { "bin": "bin/he" }, "sha512-F/1DnUGPopORZi0ni+CvrCgHQ5FyEAHRLSApuYWMmrbSwoN2Mn/7k+Gl38gJnR7yyDZk6WLXwiGod1JOWNDKGw=="],
 
@@ -3998,23 +3978,7 @@
 
     "@zone-eu/types/mongodb/mongodb-connection-string-url": ["mongodb-connection-string-url@7.0.2", "", { "dependencies": { "@types/whatwg-url": "^13.0.0", "whatwg-url": "^14.1.0" } }, "sha512-ZoS07RoFqpKYQwAk59qmrx8+jJHNHU30UjlU96QktiGn1ltvDr+vCznLX5DiUBLEpMAHatHNWV1nM/74ul66kA=="],
 
-    "@zone-eu/wild-plugins/@zone-eu/mailsplit/libbase64": ["libbase64@1.3.0", "", {}, "sha512-GgOXd0Eo6phYgh0DJtjQ2tO8dc0IVINtZJeARPeiIJqge+HdsWSuaDTe8ztQ7j/cONByDZ3zeB325AHiv5O0dg=="],
-
-    "@zone-eu/wild-plugins/@zone-eu/mailsplit/libqp": ["libqp@2.1.1", "", {}, "sha512-0Wd+GPz1O134cP62YU2GTOPNA7Qgl09XwCqM5zpBv87ERCXdfDtyKXvV7c9U22yWJh44QZqBocFnXN11K96qow=="],
-
-    "@zone-eu/wild-plugins/libmime/encoding-japanese": ["encoding-japanese@2.3.0", "", {}, "sha512-eQyh1vzHz13DUkZcJO+0IOAoKXRQwKV5IBffeuYsWZyRLGiSzfzXObCqWvqFXdX0UU8qOk+lBXbkUhMCpdJe4Q=="],
-
-    "@zone-eu/wild-plugins/libmime/libbase64": ["libbase64@1.3.0", "", {}, "sha512-GgOXd0Eo6phYgh0DJtjQ2tO8dc0IVINtZJeARPeiIJqge+HdsWSuaDTe8ztQ7j/cONByDZ3zeB325AHiv5O0dg=="],
-
-    "@zone-eu/wild-plugins/libmime/libqp": ["libqp@2.1.1", "", {}, "sha512-0Wd+GPz1O134cP62YU2GTOPNA7Qgl09XwCqM5zpBv87ERCXdfDtyKXvV7c9U22yWJh44QZqBocFnXN11K96qow=="],
-
-    "@zone-eu/zone-mta/@zone-eu/mailsplit/libbase64": ["libbase64@1.3.2", "", {}, "sha512-fFCoI0ceXhTu/0QiJ6Uf6BV9k7X/8QW2/D4BR1vw3BPrHcIjLbGLH+U7inQ4SeWrfNCOmpGE09Qt4XjSFfus0g=="],
-
-    "@zone-eu/zone-mta/@zone-eu/mailsplit/libqp": ["libqp@2.1.2", "", {}, "sha512-rp+U80tl9Os4K7GnVbPzPRmghPu6eqB8rcF+ontvNAnoga0JhMFG/bkTD/reC8yoznKMgOc5/ttZHJasiWeFPw=="],
-
-    "@zone-eu/zone-mta/libmime/libbase64": ["libbase64@1.3.2", "", {}, "sha512-fFCoI0ceXhTu/0QiJ6Uf6BV9k7X/8QW2/D4BR1vw3BPrHcIjLbGLH+U7inQ4SeWrfNCOmpGE09Qt4XjSFfus0g=="],
-
-    "@zone-eu/zone-mta/libmime/libqp": ["libqp@2.1.2", "", {}, "sha512-rp+U80tl9Os4K7GnVbPzPRmghPu6eqB8rcF+ontvNAnoga0JhMFG/bkTD/reC8yoznKMgOc5/ttZHJasiWeFPw=="],
+    "@zone-eu/zone-mta/js-yaml/argparse": ["argparse@3.0.4", "", {}, "sha512-fwWK3Zq22l4XJJjx5mcBHGikIk+hJqO+32dPm0Jur7+rtG5x1scOjSfdT9ZKeWHPpsya/l0HHK4tDImBkTrtvA=="],
 
     "ajv-formats/ajv/json-schema-traverse": ["json-schema-traverse@1.0.0", "", {}, ""],
 
@@ -4113,10 +4077,6 @@
     "js-beautify/glob/path-scurry": ["path-scurry@1.11.1", "", { "dependencies": { "lru-cache": "^10.2.0", "minipass": "^5.0.0 || ^6.0.2 || ^7.0.0" } }, "sha512-Xa4Nw17FS9ApQFJ9umLiJS4orGjm7ZzwUrwamcGQuHSzDyth9boKDaycYdDcZDuqYATXw4HFXgaqWTctW/v1HA=="],
 
     "knex/debug/ms": ["ms@2.1.2", "", {}, "sha512-sGkPx+VjMtmA6MX27oA4FBFELFCZZ4S4XqeGOXCv68tT+jb3vk/RyaKWP0PTKyWtmLSM0b+adUTEvbs1PEaH2w=="],
-
-    "mailauth/libmime/libbase64": ["libbase64@1.3.2", "", {}, "sha512-fFCoI0ceXhTu/0QiJ6Uf6BV9k7X/8QW2/D4BR1vw3BPrHcIjLbGLH+U7inQ4SeWrfNCOmpGE09Qt4XjSFfus0g=="],
-
-    "mailauth/libmime/libqp": ["libqp@2.1.2", "", {}, "sha512-rp+U80tl9Os4K7GnVbPzPRmghPu6eqB8rcF+ontvNAnoga0JhMFG/bkTD/reC8yoznKMgOc5/ttZHJasiWeFPw=="],
 
     "mjml-cli/chokidar/readdirp": ["readdirp@4.1.2", "", {}, "sha512-GDhwkLfywWL2s6vEjyhri+eXmfH6j1L7JE27WhqLeYzoh/A3DBaYGEj2H/HFZCn/kMfim73FXxEJTw06WtxQwg=="],
 
