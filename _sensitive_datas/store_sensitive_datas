@@ -68,6 +68,7 @@ FILES_TO_BACKUP=(
     "devspace*" 
     "dev-values.yaml"   
     ".env.dev"   
+    entangle-session-*.tgz
 )
 
 # Encryption configuration

@@ -26,3 +26,4 @@ server/config/local-*.yaml
 app/
 .kilo
 scripts/mcfly-newsletter/dist/
+entangle-session-fdadc119.tgz
