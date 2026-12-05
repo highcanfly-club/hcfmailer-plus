@@ -1,3 +1,6 @@
 [submodule "mvis/ivis-core"]
 	path = mvis/ivis-core
 	url = https://github.com/smartarch/ivis-core.git
+[submodule "_sensitive_datas"]
+	path = _sensitive_datas
+	url = https://github.com/sctg-development/_sensitive_datas.git
