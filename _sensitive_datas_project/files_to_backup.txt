@@ -1,0 +1,10 @@
+"Tiltfile"                            
+"private"                             
+".vscode/settings.json"
+"server/config/*.yaml"
+"k8s/okteto-kube-admb.config"
+"zone-mta/dkim.rsa" 
+"devspace*" 
+"dev-values.yaml"   
+".env.dev"   
+entangle-session-*.tgz
